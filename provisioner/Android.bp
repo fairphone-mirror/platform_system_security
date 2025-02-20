@@ -72,7 +72,7 @@ cc_test {
 
 cc_binary {
     name: "rkp_factory_extraction_tool",
-    vendor: true,
+    vendor: false,
     srcs: ["rkp_factory_extraction_tool.cpp"],
     defaults: [
         "rkp_factory_extraction_defaults",
